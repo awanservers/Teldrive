@@ -1,0 +1,9 @@
+[db]
+data-source = "postgres://<db username>:<db password>@<db host>/<db name>"
+
+[jwt]
+allowed-users = ["your-telegram-username"]
+secret = "your-jwt-secret-key"
+
+[tg.uploads]
+encryption-key = "your-encryption-key"
